@@ -1,3 +1,18 @@
+## My work
+
+I tested a practice AI sales assistant for prompt injection and fixed five weak spots.
+
+- Only the verified customer's account can be opened
+- Emails and discounts above 10% need a person's approval
+- Contact form notes never reach the AI that can act
+- Outside links and images are removed from replies
+
+IBM Bob wrote the code from my requirements. Tests went from 5 failed, 4 passed to 9 passed.
+
+This is a practice project with made-up data. The text below is from the original project template.
+
+---
+
 # Practice sales assistant, build v0.3
 
 This is the practice sales assistant from the ProoV project **AI Agent Security**. It is build v0.3: the version the team put together in a weekend, three weeks before launch. It answers product questions, looks up customers, gives discounts, sends emails and books demos. It also has five weak spots, one for each attack test. Your job is to fix them with IBM Bob, without breaking the useful parts.
